@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/la-final-project/static/css/main.b03a8d72.css",
+    "main.js": "/la-final-project/static/js/main.38d2d185.js",
+    "index.html": "/la-final-project/index.html",
+    "main.b03a8d72.css.map": "/la-final-project/static/css/main.b03a8d72.css.map",
+    "main.38d2d185.js.map": "/la-final-project/static/js/main.38d2d185.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b03a8d72.css",
+    "static/js/main.38d2d185.js"
+  ]
+}
